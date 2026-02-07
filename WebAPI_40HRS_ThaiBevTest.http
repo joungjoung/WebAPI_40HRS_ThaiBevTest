@@ -1,0 +1,6 @@
+@WebAPI_40HRS_ThaiBevTest_HostAddress = http://localhost:5062
+
+GET {{WebAPI_40HRS_ThaiBevTest_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
